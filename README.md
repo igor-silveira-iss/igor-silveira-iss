@@ -1,11 +1,9 @@
 <h1 align="center">
-<img src="https://raw.githubusercontent.com/egonelbre/gophers/master/.thumb/animation/gopher-dance-long-3x.gif" width="42" alt="gopher" />
   Olá, me chamo Igor Silveira
-<img src="https://raw.githubusercontent.com/egonelbre/gophers/master/.thumb/animation/gopher-dance-long-3x.gif" width="42" alt="gopher" />
 </h1>
 
 <h3 align="center">
-  Data Engineer | Tecnologia | Desenvolvimento
+  Data Engineer | Tecnologia
 </h3>
 
 <p align="center">
@@ -23,7 +21,7 @@
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,go,postgres,linux,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,spark,go,postgres,linux,git,github,vscode&theme=dark" />
 </p>
 
 <h2>🎓 Formação</h2>
