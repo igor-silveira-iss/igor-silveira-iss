@@ -21,7 +21,7 @@
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,spark,go,postgres,linux,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,go,gcp,postgres,mysql,linux,git,github,vscode&theme=dark" />
 </p>
 
 <h2>🎓 Formação</h2>
