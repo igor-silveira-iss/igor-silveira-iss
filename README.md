@@ -1,5 +1,7 @@
 <h1 align="center">
+<img src="https://skillicons.dev/icons?i=python&theme=dark" />
   Olá, me chamo Igor Silveira
+<img src="https://skillicons.dev/icons?i=python&theme=dark" />
 </h1>
 
 <h3 align="center">
@@ -21,7 +23,7 @@
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,go,gcp,postgres,mysql,linux,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,go,gcp,docker,postgres,mysql,linux,git,github,vscode&theme=dark" />
 </p>
 
 <h2>🎓 Formação</h2>
