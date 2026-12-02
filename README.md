@@ -23,7 +23,7 @@
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,go,gcp,docker,postgres,mysql,linux,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,go,gcp,aws,docker,postgres,mysql,linux,git,github,vscode&theme=dark" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
