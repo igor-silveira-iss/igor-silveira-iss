@@ -25,6 +25,10 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,go,gcp,docker,postgres,mysql,linux,git,github,vscode&theme=dark" />
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
+</p>
 
 <h2>🎓 Formação</h2>
 
